@@ -1,0 +1,11 @@
+{
+    "name": "Dream",
+    "alias": "dream",
+    "description": "Dream — a thin child of the Base template.",
+    "keywords": [],
+    "priority": 100,
+    "providers": [
+        "Templates\\Dream\\Providers\\DreamTemplateServiceProvider"
+    ],
+    "files": []
+}

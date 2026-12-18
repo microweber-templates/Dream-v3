@@ -1,0 +1,24 @@
+{
+    "name": "microweber-templates/dream",
+    "description": "Dream — a thin child of the Base template.",
+    "type": "microweber-template",
+    "authors": [
+        {
+            "name": "Microweber Team",
+            "email": "info@microweber.com"
+        }
+    ],
+    "keywords": [
+        "website",
+        "cms",
+        "template",
+        "dream",
+        "child",
+        "base"
+    ],
+    "extra": {
+        "preview_url": "https://templates.microweber.com/dream/public",
+        "target-dir": "Dream"
+    },
+    "license": "MIT"
+}
