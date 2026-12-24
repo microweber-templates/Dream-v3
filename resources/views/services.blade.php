@@ -120,6 +120,7 @@ description: Interface, interaction, product, and connected work.
 @endsection
 
 @section('content')
+<div class="edit" rel="content" field="content">
 
 <div class="dream-page" id="dream-top">
     <header class="dream-nav">
@@ -248,5 +249,6 @@ description: Interface, interaction, product, and connected work.
         </div>
         <a class="dream-up" href="#dream-top" aria-label="Back to top"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 14l6-6 6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
     </footer>
+</div>
 </div>
 @endsection
