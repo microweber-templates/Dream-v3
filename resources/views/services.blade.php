@@ -111,8 +111,9 @@ description: Interface, interaction, product, and connected work.
         .dream-bar { flex-wrap: wrap; min-height: 56px; }
         .dream-mark { margin-right: auto; }
         .dream-bar { width: 100%; margin: 0; padding: 0 10px; box-sizing: border-box; }
-        .dream-links { order: 3; flex: 1 0 100%; display: flex; flex-wrap: nowrap; justify-content: space-between; gap: 4px; width: 100%; padding-bottom: 8px; }
-        .dream-page .dream-nav .dream-links a { font-size: 9px; letter-spacing: 0; }
+        .dream-links { order: 3; flex: 1 0 100%; display: flex; flex-wrap: nowrap; justify-content: flex-start; gap: 18px; width: 100%; padding-bottom: 4px; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+        .dream-links::-webkit-scrollbar { display: none; }
+        .dream-page .dream-nav .dream-links a { display: inline-flex; align-items: center; min-height: 44px; font-size: 12px; letter-spacing: 0.04em; }
         .dream-page .dream-nav a.dream-mark { font-size: 20px; letter-spacing: 0; text-transform: none; }
     }
 </style>
