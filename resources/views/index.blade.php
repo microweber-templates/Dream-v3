@@ -18,12 +18,12 @@
     .dream-links { display: flex; flex-wrap: nowrap; gap: 16px; list-style: none; margin: 0; padding: 0; flex: 1; min-width: 0; }
     .dream-page .dream-nav a { color: #fff; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; white-space: nowrap; }
     .dream-tools { display: flex; gap: 12px; flex: 0 0 auto; }
-    .dream-hero { position: relative; min-height: 640px; background: #1c2430 center / cover no-repeat; display: flex; align-items: center; justify-content: center; text-align: center; }
-    .dream-hero:after { content: ""; position: absolute; inset: 0; background: rgba(18, 24, 34, 0.46); }
+    .dream-hero { position: relative; min-height: 100vh; background: #1c2430 center / cover no-repeat; display: flex; align-items: center; justify-content: center; text-align: center; }
+    .dream-hero:after { content: ""; position: absolute; inset: 0; background: rgba(18, 24, 34, 0.5); }
     .dream-hero-copy { position: relative; z-index: 1; padding: 90px 20px 70px; }
     .dream-hero h1, .dream-hero p, .dream-hero a { color: #fff; }
-    .dream-hero h1 { margin: 0 0 12px; font-size: 84px; font-weight: 600; letter-spacing: -0.03em; color: #fff; }
-    .dream-hero p { margin: 0 0 26px; color: #fff; font-size: 18px; }
+    .dream-hero h1 { margin: 0 0 14px; font-size: 92px; font-weight: 600; letter-spacing: -0.03em; color: #fff; }
+    .dream-hero p { margin: 0 0 34px; color: #fff; font-size: 18px; }
     .dream-page a.dream-btn { display: inline-block; background: #425cbb; color: #fff; border: 1px solid #425cbb; border-radius: 40px; padding: 12px 26px; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; }
     .dream-socials { position: absolute; left: 0; right: 0; bottom: 22px; z-index: 1; display: flex; justify-content: center; gap: 16px; }
     .dream-page .dream-socials a { color: #fff; font-size: 14px; display: inline-flex; }
@@ -98,9 +98,8 @@
         .dream-bar { flex-wrap: wrap; min-height: 56px; }
         .dream-mark { margin-right: auto; }
         .dream-bar { width: 100%; margin: 0; padding: 0 10px; box-sizing: border-box; }
-        .dream-links { order: 3; flex: 1 0 100%; display: flex; flex-wrap: nowrap; justify-content: flex-start; gap: 18px; width: 100%; padding-bottom: 4px; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
-        .dream-links::-webkit-scrollbar { display: none; }
-        .dream-page .dream-nav .dream-links a { display: inline-flex; align-items: center; min-height: 44px; font-size: 12px; letter-spacing: 0.04em; }
+        .dream-links { order: 3; flex: 1 0 100%; display: flex; flex-wrap: nowrap; justify-content: space-between; gap: 4px; width: 100%; padding-bottom: 8px; }
+        .dream-page .dream-nav .dream-links a { font-size: 9px; letter-spacing: 0; }
         .dream-page .dream-nav a.dream-mark { font-size: 20px; letter-spacing: 0; text-transform: none; }
     }
 </style>
