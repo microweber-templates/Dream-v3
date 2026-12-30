@@ -111,9 +111,8 @@ description: Second Dream journal layout.
         .dream-bar { flex-wrap: wrap; min-height: 56px; }
         .dream-mark { margin-right: auto; }
         .dream-bar { width: 100%; margin: 0; padding: 0 10px; box-sizing: border-box; }
-        .dream-links { order: 3; flex: 1 0 100%; display: flex; flex-wrap: nowrap; justify-content: flex-start; gap: 18px; width: 100%; padding-bottom: 4px; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
-        .dream-links::-webkit-scrollbar { display: none; }
-        .dream-page .dream-nav .dream-links a { display: inline-flex; align-items: center; min-height: 44px; font-size: 12px; letter-spacing: 0.04em; }
+        .dream-links { order: 3; flex: 1 0 100%; display: flex; flex-wrap: nowrap; justify-content: space-between; gap: 4px; width: 100%; padding-bottom: 8px; }
+        .dream-page .dream-nav .dream-links a { font-size: 9px; letter-spacing: 0; }
         .dream-page .dream-nav a.dream-mark { font-size: 20px; letter-spacing: 0; text-transform: none; }
     }
 </style>
@@ -157,27 +156,27 @@ description: Second Dream journal layout.
         <div class="dream-wrap">
             <div class="dream-cards">
                 <article class="dream-card">
-                    <img src="{{ template_asset('img/agency/blog-camera.jpg') }}" alt="">
+                    <a href="{{ site_url() }}where-big-ideas-begin"><img src="{{ template_asset('img/content/where-big-ideas-begin.jpg') }}" alt="Where Big Ideas Begin"></a>
                     <div>
-                        <p class="dream-cats">B1 Category 2 &nbsp; B2 Category 2</p>
-                        <h3>Opinion: Mobile camera apps have reached saturation point</h3>
-                        <p class="dream-meta">by ADMIN ISTRATOR</p>
+                        <p class="dream-cats">Journal</p>
+                        <h3><a href="{{ site_url() }}where-big-ideas-begin">Where Big Ideas Begin</a></h3>
+                        <p class="dream-meta">by Dream Studio</p>
                     </div>
                 </article>
                 <article class="dream-card">
-                    <img src="{{ template_asset('img/agency/blog-laptop.jpg') }}" alt="">
+                    <a href="{{ site_url() }}design-with-purpose"><img src="{{ template_asset('img/content/design-with-purpose.jpg') }}" alt="Design With Purpose"></a>
                     <div>
-                        <p class="dream-cats">B1 Category 1 &nbsp; B1 Category 3</p>
-                        <h3>Doing more with less: A guide to downsized living</h3>
-                        <p class="dream-meta">by ADMIN ISTRATOR</p>
+                        <p class="dream-cats">Journal</p>
+                        <h3><a href="{{ site_url() }}design-with-purpose">Design With Purpose</a></h3>
+                        <p class="dream-meta">by Dream Studio</p>
                     </div>
                 </article>
                 <article class="dream-card">
-                    <img src="{{ template_asset('img/agency/blog-mountains.jpg') }}" alt="">
+                    <a href="{{ site_url() }}from-concept-to-launch"><img src="{{ template_asset('img/content/from-concept-to-launch.jpg') }}" alt="From Concept to Launch"></a>
                     <div>
-                        <p class="dream-cats">B1 Category 2 &nbsp; B2 Category 2</p>
-                        <h3>Opinion: Mobile camera apps have reached saturation point copy</h3>
-                        <p class="dream-meta">by ADMIN ISTRATOR</p>
+                        <p class="dream-cats">Journal</p>
+                        <h3><a href="{{ site_url() }}from-concept-to-launch">From Concept to Launch</a></h3>
+                        <p class="dream-meta">by Dream Studio</p>
                     </div>
                 </article>
             </div>
@@ -216,24 +215,24 @@ description: Second Dream journal layout.
                 <div>
                     <h3>Recent News</h3>
                     <div class="dream-news">
-                        <img src="{{ template_asset('img/agency/blog-camera.jpg') }}" alt="">
+                        <img src="{{ template_asset('img/content/where-big-ideas-begin.jpg') }}" alt="">
                         <div>
-                            <p class="dream-news-title">Opinion: Mobile camera apps have reached saturation point</p>
-                            <p class="dream-news-date">Dec 01, 2017</p>
+                            <p class="dream-news-title"><a href="{{ site_url() }}where-big-ideas-begin">Where Big Ideas Begin</a></p>
+                            <p class="dream-news-date">20 Nov 2026</p>
                         </div>
                     </div>
                     <div class="dream-news">
-                        <img src="{{ template_asset('img/agency/blog-laptop.jpg') }}" alt="">
+                        <img src="{{ template_asset('img/content/design-with-purpose.jpg') }}" alt="">
                         <div>
-                            <p class="dream-news-title">Doing more with less: A guide to downsized living</p>
-                            <p class="dream-news-date">Dec 01, 2017</p>
+                            <p class="dream-news-title"><a href="{{ site_url() }}design-with-purpose">Design With Purpose</a></p>
+                            <p class="dream-news-date">15 Oct 2026</p>
                         </div>
                     </div>
                     <div class="dream-news">
-                        <img src="{{ template_asset('img/agency/blog-mountains.jpg') }}" alt="">
+                        <img src="{{ template_asset('img/content/from-concept-to-launch.jpg') }}" alt="">
                         <div>
-                            <p class="dream-news-title">Opinion: Mobile camera apps have reached saturation point copy</p>
-                            <p class="dream-news-date">Dec 01, 2017</p>
+                            <p class="dream-news-title"><a href="{{ site_url() }}from-concept-to-launch">From Concept to Launch</a></p>
+                            <p class="dream-news-date">10 Sep 2026</p>
                         </div>
                     </div>
                 </div>
